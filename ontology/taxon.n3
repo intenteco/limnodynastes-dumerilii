@@ -1,0 +1,22 @@
+@prefix eco: <https://ecopunk.org/ontology/biosphere#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix dwc: <http://rs.tdwg.org/dwc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://ecopunk.org/entity/taxa/limnodynastes-dumerilii> a eco:HerpetofaunaSpecimen ;
+    dct:title "Eastern banjo frog" ;
+    dwc:scientificName "Limnodynastes dumerilii" ;
+    dwc:vernacularName "Eastern banjo frog" ;
+    dwc:order "Anura" ;
+    dwc:family "Limnodynastidae" ;
+    eco:bodyPlan "frog" ;
+    eco:bodyLengthM "0.07"^^xsd:decimal ;
+    eco:adultMassKg "0.025"^^xsd:decimal ;
+    eco:groundContact "y_0" ;
+    eco:buoyancySpecificGravity "1.03"^^xsd:decimal ;
+    eco:safeDistanceM "8.0"^^xsd:decimal ;
+    eco:nonViolent true ;
+    eco:hasSocket <https://ecopunk.org/entity/taxa/limnodynastes-dumerilii#socket_ground_contact> ;
+    eco:hasSocket <https://ecopunk.org/entity/taxa/limnodynastes-dumerilii#socket_gaze> ;
+    eco:hasSocket <https://ecopunk.org/entity/taxa/limnodynastes-dumerilii#socket_jaw_or_gill> ;
+    eco:hasSocket <https://ecopunk.org/entity/taxa/limnodynastes-dumerilii#socket_inspect> .
