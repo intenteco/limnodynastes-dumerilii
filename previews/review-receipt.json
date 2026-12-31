@@ -61,7 +61,7 @@
   "scope": "native readback PNG projection; not model acceptance or an adapter capability receipt",
   "source": {
     "bytes": 205056,
-    "path": "\\\\?\\C:\\github\\eco-intent\\limnodynastes-dumerilii\\dist\\limnodynastes-dumerilii.10d",
+    "path": "\\/?/<workspace>/eco-intent/limnodynastes-dumerilii/dist/limnodynastes-dumerilii.10d",
     "sha256": "abedb25f76010745cd783098f5e261332724be32f48ce526922bf1b9b8706526"
   },
   "textures": {
