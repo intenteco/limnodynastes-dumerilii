@@ -61,13 +61,13 @@
   "scope": "native readback PNG projection; not model acceptance or an adapter capability receipt",
   "source": {
     "bytes": 1466048,
-    "path": "\\\\?\\C:\\github\\eco-intent\\limnodynastes-dumerilii\\dist\\limnodynastes-dumerilii-pbr.10d",
+    "path": "limnodynastes-dumerilii/dist/limnodynastes-dumerilii-pbr.10d",
     "sha256": "7b866be17fe53362f59f47b50ff70c88e04a455238e6fae6f15e56373d692bbc"
   },
   "textures": {
     "asset_key": "outputs/limnodynastes-dumerilii-pbr.10d",
     "auto_discovered": false,
-    "hmc_path": "C:\\github\\eco-intent\\limnodynastes-dumerilii\\dist\\limnodynastes-dumerilii.hmc",
+    "hmc_path": "limnodynastes-dumerilii/dist/limnodynastes-dumerilii.hmc",
     "hmc_sha256": "174e60c32920da499c7507c94902190076a3ebb76e72b3a8b625a7ef2144b621",
     "requested": 2,
     "resident": 2
